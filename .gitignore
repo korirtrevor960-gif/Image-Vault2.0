@@ -1,0 +1,29 @@
+# Gradle / build outputs
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local machine config and secrets
+local.properties
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+.externalNativeBuild/
+.cxx/
+captures/

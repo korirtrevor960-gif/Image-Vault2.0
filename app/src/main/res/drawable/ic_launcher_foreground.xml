@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Padlock shackle -->
+    <path
+        android:pathData="M40,52 L40,42 A14,14 0 0 1 68,42 L68,52"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <!-- Padlock body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,52 L74,52 A4,4 0 0 1 78,56 L78,80 A4,4 0 0 1 74,84 L34,84 A4,4 0 0 1 30,80 L30,56 A4,4 0 0 1 34,52 Z" />
+</vector>
